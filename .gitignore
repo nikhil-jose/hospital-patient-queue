@@ -1,0 +1,4 @@
+patients.txt
+*.exe
+*.out
+hospital_queue
